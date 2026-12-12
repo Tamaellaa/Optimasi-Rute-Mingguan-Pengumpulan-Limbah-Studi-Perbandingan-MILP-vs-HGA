@@ -1,0 +1,9 @@
+numpy
+pandas
+openpyxl
+scipy
+matplotlib
+requests
+highspy>=1.7
+numba>=0.58
+jupyterlab
